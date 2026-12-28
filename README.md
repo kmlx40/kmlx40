@@ -24,7 +24,8 @@ I am a passionate developer and maker focused on **Cybersecurity, Penetration Te
 <p align="left">
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
+</p> 
+
 #### 🐬 Flipper Zero DIY (In Progress)
 
 A custom-built multi-tool for hackers and geeks, replicating and expanding upon core functionalities like Sub-GHz, RFID, and IR protocols using custom developer boards and modular architecture.
