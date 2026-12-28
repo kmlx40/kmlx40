@@ -29,10 +29,10 @@ I am a passionate developer and maker focused on **Cybersecurity, Penetration Te
 ###🐬 Flipper Zero DIY (In Progress)
 
 A custom-built multi-tool for hackers and geeks, replicating and expanding upon core functionalities like Sub-GHz, RFID, and IR protocols using custom developer boards and modular architecture.
----
+
 https://github.com/kmlx40/HexaRF-Open-source-pcb
----
----
+
+
 
 <p align="center">
   <i>"Stay curious, keep breaking things, and build something cool."</i>
