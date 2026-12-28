@@ -1,8 +1,8 @@
 # Hi there, I'm Kmlx! 👋
 
 <p align="center">
-  <a href="https://tiktok.com/@morki.tech"><img src="https://img.shields.io/badge/TikTok-@morki.tech-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
-  <a href="https://github.com/Morki-Tech"><img src="https://img.shields.io/badge/GitHub-Morki--Tech-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+  <a href="https://tiktok.com/@mkmlx.tech"><img src="https://img.shields.io/badge/TikTok-@kmlx.tech-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <a href="https://github.com/kmlx40"><img src="https://img.shields.io/badge/GitHub-kmlx40-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
 ---
