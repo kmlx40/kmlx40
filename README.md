@@ -1,7 +1,7 @@
 # Hi there, I'm Kmlx! 👋
 
 <p align="center">
-  <a href="https://tiktok.com/@mkmlx.tech"><img src="https://img.shields.io/badge/TikTok-@kmlx.tech-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <a href="https://tiktok.com/@kmlx.tech"><img src="https://img.shields.io/badge/TikTok-@kmlx.tech-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
   <a href="https://github.com/kmlx40"><img src="https://img.shields.io/badge/GitHub-kmlx40-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 </p>
 
@@ -9,7 +9,7 @@
 
 ### 💻 About Me
 
-I am a passionate developer and maker focused on **Cybersecurity, Penetration Testing, and Embedded Electronics**. I love exploring how things work under the hood, building custom hardware devices, and developing low-level firmware.
+I am a passionate developer and maker focused on **Cybersecurity, Penetration Testing, and Embedded Electronics**. I love exploring how things work under the cover, building custom hardware devices, and developing low-level firmware.
 
 - 🛠️ Currently building a **DIY Flipper Zero** from scratch based on the project made by Teapot
 - 📡 Experienced in hardware hacking and working with **ESP32** microcontrollers.
