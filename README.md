@@ -1,16 +1,37 @@
-## Hi there 👋
+# Hi there, I'm Kmlx! 👋
 
-<!--
-**kmlx40/kmlx40** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <a href="https://tiktok.com/@morki.tech"><img src="https://img.shields.io/badge/TikTok-@morki.tech-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"></a>
+  <a href="https://github.com/Morki-Tech"><img src="https://img.shields.io/badge/GitHub-Morki--Tech-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 About Me
+
+I am a passionate developer and maker focused on **Cybersecurity, Penetration Testing, and Embedded Electronics**. I love exploring how things work under the hood, building custom hardware devices, and developing low-level firmware.
+
+- 🛠️ Currently building a **DIY Flipper Zero** from scratch based on the project made by Teapot
+- 📡 Experienced in hardware hacking and working with **ESP32** microcontrollers.
+- 🎯 Interested in network security, hardware pentesting, and open-source tool development.
+
+---
+
+### 🛠️ Tech Stack & Skills
+
+#### Hardware & Microcontrollers
+
+<p align="left">
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white" alt="ESP32" />
+
+#### 🐬 Flipper Zero DIY (In Progress)
+
+A custom-built multi-tool for hackers and geeks, replicating and expanding upon core functionalities like Sub-GHz, RFID, and IR protocols using custom developer boards and modular architecture.
+---
+https://github.com/kmlx40/HexaRF-Open-source-pcb
+---
+---
+
+<p align="center">
+  <i>"Stay curious, keep breaking things, and build something cool."</i>
+</p>
